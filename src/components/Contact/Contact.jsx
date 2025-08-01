@@ -44,8 +44,8 @@ const Contact = ({ data, socialData }) => {
                 </div>
                 <div className="st-single-info-details">
                   <h4>Email</h4>
-                  <Link to="#">devis@example.com</Link>
-                  <Link to="#">info@support.com</Link>
+                  <Link to="mailto:pratikshasable95@gmail.com">pratikshasable95@gmail.com</Link>
+                  <Link to="mailto:ihope4others@gmail.com">ihope4others@gmail.com</Link>
                 </div>
               </div>
               <div className="st-single-contact-info">
@@ -54,8 +54,8 @@ const Contact = ({ data, socialData }) => {
                 </div>
                 <div className="st-single-info-details">
                   <h4>Phone</h4>
-                  <span>+1 876-369-9009</span>
-                  <span>+1 213-519-1786</span>
+                  <span>+91 7821-064-856</span>
+                  <span>+91 9067-877-517</span>
                 </div>
               </div>
               <div className="st-single-contact-info">
@@ -64,7 +64,7 @@ const Contact = ({ data, socialData }) => {
                 </div>
                 <div className="st-single-info-details">
                   <h4>Address</h4>
-                  <span>2661 High Meadow Lane Bear Creek, <br />Olancha, KY 93544</span>
+                  <span>Katraj, Pune-411046 <br />Maharashtra, India</span>
                 </div>
               </div>
               <div className="st-social-info">

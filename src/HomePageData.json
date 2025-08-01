@@ -2,43 +2,43 @@
   "heroData": {
     "bgImgLink": "/images/background/hero-bg.jpg",
     "imgLink": "/images/section/hero-img.jpg",
-    "title": "Edward <br /> Davis",
+    "title": "Pratiksha <br /> Sable",
     "subTitle": "Hello, I’m",
-    "designation": "Visual Designer"
+    "designation": "Software Developer"
   },
   "aboutData": {
     "imgLink": "/images/section/about.jpg",
     "cvPdf": "/images/Resume.pdf",
-    "title": "Hi There! I'm Edward Davis",
-    "subtitle": "Visual Designer",
-    "text": "I am a Visual Designer with a strong focus on digital branding. Visul design seeks to attract, inspire, create desires and otivate people to respond to messages, with a view to making a favorable impact.",
+    "title": "Hi There! I'm Pratiksha Sable",
+    "subtitle": "Software Developer",
+    "text": "I am a Software Developer with a strong focus on digital branding. Visual design seeks to attract, inspire, create desires and motivate people to respond to messages, with a view to making a favorable impact.",
     "details": [
       {
         "title": "Birthday",
-        "info": "May 07, 1990"
+        "info": "May 05, 1995"
       },
       {
         "title": "Phone",
-        "info": "+1 876-369-9009"
+        "info": "+91 7821-064-856 "
       },
       {
         "title": "Email",
-        "info": "devis@example.com"
+        "info": "pratikshasable95@gmail.com"
       },
       {
         "title": "From",
-        "info": "2661 Hich meadow lane bear creek"
+        "info": "Pune, India"
       },
       {
         "title": "Language",
-        "info": "English, Germanic"
+        "info": "English, Marathi, Hindi"
       },
       {
         "title": "Freelance",
         "info": "Available"
       },
       {
-        "title": "Freelance",
+        "title": "Immediate",
         "info": "Available"
       }
     ]
@@ -47,48 +47,49 @@
     "services": [
       {
         "imgLink": "/images/icon/icon1.png",
-        "title": "Sketches",
-        "text": "Lorem ipsum dolor sittem ametamn elit, per sed do eiusmoad teimpor sittem elit inuning utsed sittem.",
+        "title": "Wordpress Development",
+        "text": "As a WordPress developer, I create custom themes and plugins, optimize website performance, and ensure responsive, secure, and user-friendly WordPress solutions tailored to client needs.",
         "effect": "zoom-out-up",
         "duration": "500",
         "delay": "200"
       },
+  
       {
+        "imgLink": "/images/icon/icon3.png",
+        "title": "ReactJs Development",
+        "text": "Creating dynamic and responsive user interfaces using React.js. My approach involves leveraging the latest tools and best practices to build seamless web applications that provide an exceptional user experience.",
+        "effect": "zoom-out-up",
+        "duration": "500",
+        "delay": "400"
+      },
+          {
         "imgLink": "/images/icon/icon2.png",
-        "title": "UI/UX Design",
-        "text": "Lorem ipsum dolor sittem ametamn elit, per sed do eiusmoad teimpor sittem elit inuning utsed sittem.",
+        "title": "NextJs Development",
+        "text": "I specialize in building high-performance web applications using Next.js. My expertise includes server-side rendering, static site generation, and optimizing user experiences with React components.",
         "effect": "zoom-out-up",
         "duration": "500",
         "delay": "300"
       },
       {
-        "imgLink": "/images/icon/icon3.png",
-        "title": "Product Design",
-        "text": "Lorem ipsum dolor sittem ametamn elit, per sed do eiusmoad teimpor sittem elit inuning utsed sittem.",
-        "effect": "zoom-out-up",
-        "duration": "500",
-        "delay": "400"
-      },
-      {
         "imgLink": "/images/icon/icon4.png",
-        "title": "App Design",
-        "text": "Lorem ipsum dolor sittem ametamn elit, per sed do eiusmoad teimpor sittem elit inuning utsed sittem.",
+        "title": "PHP Development",
+        "text": "I specialize in creating dynamic and interactive web applications using PHP. My expertise includes developing custom plugins, optimizing database interactions, and ensuring robust security practices.",
         "effect": "zoom-out-up",
         "duration": "500",
         "delay": "500"
       },
       {
         "imgLink": "/images/icon/icon5.png",
-        "title": "Motion Graphics",
-        "text": "Lorem ipsum dolor sittem ametamn elit, per sed do eiusmoad teimpor sittem elit inuning utsed sittem.",
+        "title": "PHP/Framework Development",
+        "text": "Creating robust and scalable web applications using PHP frameworks like Laravel & CodeIgniter. Leveraging their features and best practices to deliver secure and efficient solutions for modern web development needs.",
         "effect": "zoom-out-up",
         "duration": "500",
         "delay": "600"
       },
       {
         "imgLink": "/images/icon/icon6.png",
-        "title": "Responsive Design",
-        "text": "Lorem ipsum dolor sittem ametamn elit, per sed do eiusmoad teimpor sittem elit inuning utsed sittem.",
+        "title": "Generative AI",
+        "text": "Creating responsive designs that provide an optimal viewing experience across a wide range of devices. My approach involves using flexible layouts, images, & CSS media queries to ensure a seamless user experience.",
         "effect": "zoom-out-up",
         "duration": "500",
         "delay": "700"
@@ -97,45 +98,45 @@
   },
   "skillData": {
     "title": "All the skills that I have in that field of work are mentioned.",
-    "text": "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt.",
+    "text": "Over 5.6 years of experience in the field of software development, I have honed my skills in various technologies and methodologies. My expertise includes Web Technologies, Javascript, WordPress, React.js, Next.js, Redux, tailwindCSS, Material UI, PHP, CodeIgniter, Rest API, plugin customization, and database management. Additionally, I have experience in creating responsive designs and Generative AI. I am committed to delivering high-quality solutions that meet client needs and exceed expectations.",
     "skills": [
       {
-        "title": "Photoshop",
-        "progress": "95%",
+        "title": "Web Technologies",
+        "progress": "100%",
         "effect": "fade-up",
         "duration": "500",
         "delay": "200"
       },
       {
-        "title": "Motion Graphic",
-        "progress": "75%",
+        "title": "Wordpress Development",
+        "progress": "100",
         "effect": "fade-up",
         "duration": "500",
         "delay": "300"
       },
       {
-        "title": "Adobe XD",
-        "progress": "90%",
+        "title": "ReactJs Development",
+        "progress": "80%",
         "effect": "fade-up",
         "duration": "500",
         "delay": "400"
       },
       {
-        "title": "UX Design",
-        "progress": "85%",
+        "title": "NextJs Development",
+        "progress": "75%",
         "effect": "fade-up",
         "duration": "500",
         "delay": "500"
       },
       {
-        "title": "HTML",
-        "progress": "80%",
+        "title": "PHP",
+        "progress": "90%",
         "effect": "fade-up",
         "duration": "500",
         "delay": "600"
       },
       {
-        "title": "Digital Marketing",
+        "title": "Restful API",
         "progress": "90%",
         "effect": "fade-up",
         "duration": "500",
@@ -381,24 +382,24 @@
     },
     "informations": [
       {
-        "imgLink": "/images/blog/blog1.jpg",
-        "designation": "Admin",
-        "date": "07-03-2023",
-        "title": "latest trends in Graphic design according to you?",
+        "imgLink": "/images/blog/blog1.png",
+        "designation": "Ptatiksha",
+        "date": "02-06-2025",
+        "title": "Exploring Astro -The Future of Fast, Morden Web Development.",
         "href": "/blog/blog-details"
       },
       {
-        "imgLink": "/images/blog/blog2.jpg",
-        "designation": "Admin",
+        "imgLink": "/images/blog/blog2.png",
+        "designation": "Ptatiksha",
         "date": "07-03-2023",
-        "title": "What are the latest trends in Graphic design according to you?",
+        "title": "How AI is Revolutionizing Web Development in 2025?",
         "href": "/blog/blog-details"
       },
       {
-        "imgLink": "/images/blog/blog3.jpg",
-        "designation": "Admin",
-        "date": "07-03-2023",
-        "title": "Trends in Graphic design according to you?",
+        "imgLink": "/images/blog/blog3.png",
+        "designation": "Pratiksha",
+        "date": "12-11-2024",
+        "title": "7 Essentials Concepts Every Web Developer Shold Master!",
         "href": "/blog/blog-details"
       },
       {
@@ -452,14 +453,14 @@
     "informations": [
       {
         "imgLink": "/images/client/client1.png",
-        "title": "Richard Miles",
-        "designation": "Chairman",
-        "text": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ullam accusamus autem itaque blanditiis enim debitis totam facilis reiciendis voluptate aspernatur!"
+        "title": "Yogesh Brahmankar",
+        "designation": "CEO, SCEI",
+        "text": "We wanted a modern, clean, and fast website to showcase our tech services—and that's exactly what we got. The WordPress site delivered was professional, easy to manage, and perfectly aligned with our brand. Great work!"
       },
       {
         "imgLink": "/images/client/client2.png",
-        "title": "Vesta Shufelt",
-        "designation": "Executive Director",
+        "title": "Pallavi Pawar",
+        "designation": "Project Manager",
         "text": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ullam accusamus autem itaque blanditiis enim debitis totam facilis reiciendis voluptate aspernatur!"
       },
       {
@@ -492,43 +493,58 @@
     "experienceTitle": "Experience",
     "experience": [
       {
-        "title": "Senior UX/UI Designer",
-        "duration": "Jan 2020 - Present",
-        "subTitle": "Bergnaum, Hills and Howe",
-        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis."
+        "title": "Software Developer",
+        "duration": "April 2025 - Present",
+        "subTitle": "ITHENA Technologies, Pune, India",
+        "text": "Customized WordPress plugins, integrated REST APIs, and enhanced UI as per client needs. Currently contributing to iServ, a React.js platform leveraging AI/ML for business automation."
       },
       {
-        "title": "Product Designer",
-        "duration": "Jan 2016 - December 2019",
-        "subTitle": "Langosh, Sipes and Raynor",
-        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis."
+        "title": "Senior Web Developer",
+        "duration": "Jan 2022 - Jan 2025",
+        "subTitle": "Groots Software Technologies, Pune, India",
+        "text": "Proficient in developing responsive and dynamic websites using WordPress, PHP, CodeIgniter, and WooCommerce. Skilled in modern front-end technologies including React, Next.js, Material UI, and Tailwind CSS. Expertise in API integration and MySQL database management, ensuring seamless data flow and storage."
       },
+      
       {
-        "title": "UI/UX Designer",
-        "duration": "Jan 2014 - December 2015",
-        "subTitle": "Strosin, Maggio and Homenick",
-        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis."
+        "title": "Senior Web Developer",
+        "duration": "Jan 2021 - Jan 2022",
+        "subTitle": "Dreams International Pvt. Ltd., Pune, India",
+        "text": "As a Senior Web Developer, I led the development of complex web applications, focusing on performance optimization, security, and user experience. My role involved collaborating with cross-functional teams to deliver high-quality software solutions."
+      },
+       {
+        "title": "Web Designer",
+        "duration": "April 2019 - Jan 2021",
+        "subTitle": "Dreams International Pvt. Ltd., Pune, India",
+        "text": "As a Web Designer, I was responsible for creating visually appealing and user-friendly website designs. My role involved collaborating with developers to implement design concepts and ensure a seamless user experience."  
       }
+
     ],
     "educationTitle": "Education",
     "education": [
+    
       {
-        "title": "Master of Computer Science",
-        "duration": "2015 - 2016",
-        "subTitle": "University of XYZ",
-        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis."
+        "title": "Bachelor of Engineering in Computer",
+        "duration": "2012 - 2016",
+        "subTitle": "Savitribai Phule Pune University",
+        "text": "With first class honors, specializing in Computer Engineering. The program included a comprehensive curriculum covering software development, algorithms, and system design."
+      },
+       {
+        "title": "High School",
+        "duration": "2010 - 2012",
+        "subTitle": "Science and Mathematics",
+        "text": "HSC completed with a focus on Science and Mathematics, preparing for higher education in engineering."
       },
       {
-        "title": "Bachelor of Computer Science",
-        "duration": "2010 - 2014",
-        "subTitle": "University of ABC",
-        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis."
+        "title": "Junior School",
+        "duration": "2007 - 2010",
+        "subTitle": "General Studies",
+        "text": "High school education, focusing on a broad range of subjects."
       },
-      {
-        "title": "Diploma in Computer Science",
-        "duration": "2006 - 2010",
-        "subTitle": "XYZ Institution",
-        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis."
+        {
+        "title": "Primary School",
+        "duration": "2004 - 2007",
+        "subTitle": "General Studies",
+        "text": "Primary education, focusing on foundational skills and knowledge."
       }
     ]
   },
@@ -536,28 +552,28 @@
     "formTitle": "Just say Hello",
     "title": "Contact Info",
     "subTitle": "Visite my social profile and get connected",
-    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla tincidunt id faucibus sed suscipit feugiat."
+    "text": "Feel free to reach out to me for any inquiries, collaborations, or just to say hello. I'm always open to new opportunities and connections."
   },
   "socialData": [
     {
-      "icon": "dribbble",
-      "title": "Dribbble",
-      "link": "/"
-    },
-    {
-      "icon": "behance",
-      "title": "Behance",
-      "link": "/"
-    },
-    {
-      "icon": "twitter",
-      "title": "Twitter",
-      "link": "/"
+      "icon": "facebook",
+      "title": "Facebook",
+      "link": "https://www.facebook.com/pratikshasable95"
     },
     {
       "icon": "linkedin",
       "title": "LinkedIn",
-      "link": "/"
+      "link": "https://www.linkedin.com/in/pratiksha-sable-079023124/"
+    },
+    {
+      "icon": "github",
+      "title": "GitHub",
+      "link": "https://github.com/ScriptSha"
+    },
+    {
+      "icon": "instagram",
+      "title": "Instagram",
+      "link": "https://www.instagram.com/pratiksha_able/"
     }
   ]
 }

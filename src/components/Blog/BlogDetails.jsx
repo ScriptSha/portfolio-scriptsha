@@ -1,16 +1,16 @@
-import { Link } from 'react-router-dom';
-import { Icon } from '@iconify/react';
-import { useEffect } from 'react';
-import './BlogDetails.scss';
-import './Blog.scss';
-import './Comment.scss';
-import '../Contact/Contact.scss';
-import Carousel from '../Slider/Carousel';
+import { Link } from "react-router-dom";
+import { Icon } from "@iconify/react";
+import { useEffect } from "react";
+import "./BlogDetails.scss";
+import "./Blog.scss";
+import "./Comment.scss";
+import "../Contact/Contact.scss";
+import Carousel from "../Slider/Carousel";
 
 const BlogDetails = () => {
   const blogDetails = {
-    heroBg: '/images/hero-bg17.jpg',
-    useFor: 'image-slider',
+    heroBg: "/images/hero-bg17.jpg",
+    useFor: "image-slider",
     sliderSetting: {
       infinite: true,
       speed: 500,
@@ -21,10 +21,10 @@ const BlogDetails = () => {
     },
     sliderImages: [
       {
-        imgLink: '/images/hero-bg3.jpg',
+        imgLink: "/images/hero-bg3.jpg",
       },
       {
-        imgLink: '/images/hero-bg4.jpg',
+        imgLink: "/images/hero-bg4.jpg",
       },
     ],
   };
@@ -42,14 +42,13 @@ const BlogDetails = () => {
         <div className="container">
           <div className="st-page-heading-in text-center">
             <h1 className="st-page-heading-title">
-              Dynamically procrastinate B2C users <br />
-              after installed base benefits..
+              Exploring Astro -The Future of Fast, Morden Web Development.
             </h1>
             <div className="st-post-label">
               <span>
-                By <Link to="">Mary Neo</Link>
+                By <Link to="">Pratiksha Sable</Link>
               </span>
-              <span>Mar 15, 2020</span>
+              <span>June 02, 2025</span>
             </div>
           </div>
         </div>
@@ -61,53 +60,50 @@ const BlogDetails = () => {
           <div className="col-lg-10 offset-md-1">
             <div className="st-post-details st-style1">
               <p>
-                Bring to the table win-win survival strategies to ensure
-                proactive domination. At the end of the day, going forward, a
-                new normal that has evolved from generation X is on the runway
-                heading towards a streamlined cloud solution. User generated
-                content in real-time will have multiple touchpoints for
-                offshoring.
+                I recently built a project using the Astro framework — and I’m
+                genuinely impressed!
               </p>
               <p>
-                Capitalize on low hanging fruit to identify a ballpark value
-                added activity to beta test. Override the digital divide with
-                additional clickthroughs from DevOps.
+                Astro is a static site generator that ships zero JavaScript by
+                default. It’s fast, minimal, and flexible — perfect for blogs,
+                portfolios, and landing pages.
               </p>
-              <img
-                className="st-zoom-in"
-                src="/images/hero-bg3.jpg"
-                alt="blog1"
-              />
-              <h2>Collaboratively administrate empowered.</h2>
+
+              <img className="st-zoom-in" src="/images/blog1.png" alt="blog1" />
+              <h2>Why I loved working with Astro:</h2>
               <div className="st-post-info">
                 <div className="st-post-text">
+                  <ul>
+                    <li>
+                      Astro is a static site generator that ships zero
+                      JavaScript by default.
+                    </li>
+                    <li>
+                      It’s fast, minimal, and flexible — perfect for blogs,
+                      portfolios, and landing pages.
+                    </li>
+                    <li>Powered by Vite (super-fast builds)</li>
+                    <li>
+                      Use your favorite frameworks together (React, Vue, Svelte,
+                      etc.)
+                    </li>
+                    <li>Built-in support for Markdown/MDX</li>
+                    <li> Perfect for SEO and performance-focused sites</li>
+                    <li>Easy deployment with platforms like Netlify</li>
+                  </ul>
+
                   <p>
-                    Podcasting operational change management inside of workflows
-                    to establish a framework. Taking seamless key performance
-                    indicators offline to maximise the long tail. Keeping your
-                    eye on the ball while performing a deep dive on the start-up
-                    mentality to derive convergence on cross-platform
-                    integration.
+                    I recently built a project using the Astro framework — and I’m
+                    genuinely impressed!
                   </p>
-                  <p>
-                    Collaboratively administrate empowered markets via
-                    plug-and-play networks. Dynamically procrastinate B2C users
-                    after installed base benefits. Dramatically visualize
-                    customer directed convergence without revolutionary ROI.
-                  </p>
-                  <p>
-                    Podcasting operational change management inside of workflows
-                    to establish a framework. Taking seamless key performance
-                    indicators offline to maximise the long tail.
-                  </p>
-                  <h2>Blog video post can also added.</h2>
+                 
                   {/* For Youtube */}
                   <div className="embed-responsive embed-responsive-16by9">
                     <iframe
                       className="embed-responsive-item"
-                      width={'100%'}
+                      width={"100%"}
                       height={459}
-                      src="https://www.youtube.com/embed/vGOL7ZvuGMc"
+                      src="https://www.youtube.com/embed/sn4cDCq52h8"
                       allowFullScreen=""
                     ></iframe>
                   </div>
@@ -115,44 +111,48 @@ const BlogDetails = () => {
                   {/* <div className="embed-responsive embed-responsive-16by9">
               <iframe className="embed-responsive-item" width="816" height="459" src="https://player.vimeo.com/video/172077385?title=0&st-byline=0&portrait=0&color=EE5A3F&autoplay=0&loop=0&wmode=transparent" allowfullscreen></iframe>
           </div> */}
+           <h2>I combined Astro with:
+</h2>
+<ul>
+                    <li>
+                      <strong>Tailwind CSS</strong> for styling (super easy to set up)
+                    </li> 
+                    <li>
+                      <strong>MDX</strong> for writing content (Markdown with React components)
+                    </li>     
+                    <li>
+                      <strong>React</strong> for interactive components (like comments)
+                    </li> 
+                    <li>
+                      <strong>Netlify</strong> for deployment (super easy to set up)
+                    </li>
+                    <li>
+                      <strong>Vercel</strong> for deployment (super easy to set up)
+                    </li>
+</ul>
                   <p>
-                    Completely synergize resource taxing relationships via
-                    premier niche markets. Professionally cultivate one-to-one
-                    customer service with robust ideas. Dynamically innovate
-                    resource-leveling customer service for state of the art
-                    customer service.
+                    Astro’s flexibility allowed me to use the best tools for each
+                    part of the project. I could write content in Markdown, use
+                    React components, and deploy the site with Netlify.
                   </p>
                   <blockquote>
-                    Integer accumsan arcu ligula, eget dictum augue egestas sed.
-                    Curabitur bibendum, lorem ac dapibus pellentesque, justo
-                    lectus bibendum enim.
+                    If you're a web developer looking for speed, simplicity, and flexibility — I highly recommend giving Astro a try.
+                    Let’s build better, faster websites.
                     <small>
-                      by: <span>Mark Parker</span>
+                      by: <span>Pratiksha Sable</span>
                     </small>
                   </blockquote>
+                  
+                 
                   <p>
-                    There are many variations of passages of Lorem Ipsum
-                    available, but the majority have suffered alteration some
-                    even slightly believable. If you are going to use passage of
-                    Lorem Ipsum.
-                  </p>
-                  <h2>Phosfluorescently engage worldwide?</h2>
-                  <p>
-                    Proactively envisioned multimedia based expertise and
-                    cross-media growth strategies. Seamlessly visualize quality
-                    intellectual capital without superior collaboration and
-                    idea-sharing. Holistically pontificate installed base
-                    portals after maintainable products.
+                    Overall, I’m really impressed with Astro. It’s a powerful
+                    framework that makes building fast, modern websites a breeze.
                   </p>
                   <Carousel data={blogDetails} />
                   {/* .st-slider */}
                   <div className="st-height-b20 st-height-lg-b20" />
                   <p>
-                    Capitalize on low hanging fruit to identify a ballpark value
-                    added activity to beta test. Override the digital divide
-                    with additional clickthroughs from DevOps. Nanotechnology
-                    immersion along the information highway will close the loop
-                    on focusing solely on the bottom line.
+                    If you're a web developer looking for speed, simplicity, and flexibility — I highly recommend giving Astro a try.
                   </p>
                 </div>
                 <div className="st-height-b35 st-height-lg-b35" />
@@ -164,16 +164,16 @@ const BlogDetails = () => {
                         <Link to="#">App</Link>
                       </li>
                       <li>
-                        <Link to="#">php</Link>
+                        <Link to="#">React</Link>
                       </li>
                       <li>
                         <Link to="#">web</Link>
                       </li>
                       <li>
-                        <Link to="#">business</Link>
+                        <Link to="#">Astro Js</Link>
                       </li>
                       <li>
-                        <Link to="#">agency</Link>
+                        <Link to="#">Web Development</Link>
                       </li>
                       <li>
                         <Link to="#">development</Link>
@@ -369,7 +369,7 @@ const BlogDetails = () => {
                       rows={5}
                       placeholder="Write here...*"
                       required=""
-                      defaultValue={''}
+                      defaultValue={""}
                     />
                   </p>
                   <p className="form-submit">
